@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" viewBox="0 0 1000 450">
+<title>Golden RTL conceptual architecture</title><desc>Parallel matrix data enters a conceptual 2 by 2 compute array and exits as four results. Activity control supports clock management.</desc>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M 0 0 L 10 5 L 0 10 z" fill="#32c8b0"/></marker></defs>
+<rect width="1000" height="450" rx="18" fill="#101c30"/>
+<g font-family="Arial, sans-serif" fill="#edf4ff">
+<text x="48" y="48" font-size="17" fill="#91acc7" font-weight="bold" letter-spacing="2">GOLDEN RTL · CONCEPTUAL ARCHITECTURE</text>
+<text x="48" y="90" font-size="34" font-weight="bold">From matrix slices to parallel results</text>
+<rect x="45" y="165" width="216" height="142" rx="14" fill="#18324d" stroke="#375474" stroke-width="2"/>
+<text x="153" y="204" text-anchor="middle" font-size="20" font-weight="bold">Parallel input</text>
+<text x="153" y="234" text-anchor="middle" font-size="16" fill="#91acc7">Matrix data</text>
+<text x="153" y="260" text-anchor="middle" font-size="16" fill="#91acc7">and controls</text>
+<path d="M261 236 H340" stroke="#32c8b0" stroke-width="4" fill="none" marker-end="url(#arrow)"/>
+<rect x="355" y="141" width="290" height="190" rx="14" fill="#18324d" stroke="#32c8b0" stroke-width="2"/>
+<text x="500" y="170" text-anchor="middle" font-size="19" font-weight="bold">2 × 2 systolic compute core</text>
+<g fill="#22546a" stroke="#32c8b0" stroke-width="1.5">
+<rect x="391" y="187" width="100" height="54" rx="6"/><rect x="509" y="187" width="100" height="54" rx="6"/>
+<rect x="391" y="251" width="100" height="54" rx="6"/><rect x="509" y="251" width="100" height="54" rx="6"/>
+</g>
+<g font-size="15" text-anchor="middle" font-weight="bold">
+<text x="441" y="220">Compute</text><text x="559" y="220">Compute</text><text x="441" y="284">Compute</text><text x="559" y="284">Compute</text>
+</g>
+<path d="M645 236 H724" stroke="#32c8b0" stroke-width="4" fill="none" marker-end="url(#arrow)"/>
+<rect x="739" y="165" width="216" height="142" rx="14" fill="#18324d" stroke="#375474" stroke-width="2"/>
+<text x="847" y="204" text-anchor="middle" font-size="20" font-weight="bold">Parallel output</text>
+<text x="847" y="234" text-anchor="middle" font-size="16" fill="#91acc7">Four coherent</text>
+<text x="847" y="260" text-anchor="middle" font-size="16" fill="#91acc7">results</text>
+<rect x="355" y="359" width="290" height="52" rx="10" fill="#23364e" stroke="#f4bb61" stroke-width="1.5"/>
+<text x="500" y="391" text-anchor="middle" font-size="18" fill="#f4bb61">Activity-aware clock control</text>
+<path d="M500 359 V331" stroke="#f4bb61" stroke-width="2" stroke-dasharray="4 5"/>
+</g></svg>
