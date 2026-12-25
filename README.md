@@ -1,10 +1,10 @@
-# Golden RTL — 2×2 Systolic Array
+# SystolicGrid-180 — 2×2 Systolic Array
 
 **Digital VLSI design · 180 nm · RTL-to-routed core**
 
 ![Golden RTL conceptual architecture](docs/assets/architecture.svg)
 
-A compact 2×2 systolic matrix-compute core with an activity-aware clock-control subsystem. The project investigates functional correctness, coherent parallel outputs and physical-design closure. The original parallel interface is the baseline for a separate serialized-interface study.
+Originally developed under the lab project name **Golden RTL**. A compact 2×2 systolic matrix-compute core with an activity-aware clock-control subsystem. The project investigates functional correctness, coherent parallel outputs and physical-design closure. The original parallel interface is the baseline for a separate serialized-interface study.
 
 ## Highlights
 
