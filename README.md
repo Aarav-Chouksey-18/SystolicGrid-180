@@ -24,9 +24,11 @@ The 170 signal bits describe the **core interface**, not physical package pins. 
 
 ## Physical implementation
 
-![Normalized placement-density view of the Golden RTL routed implementation](docs/assets/placement-density.svg)
+![Golden RTL final routed core in Cadence Innovus](docs/assets/innovus-core.png)
 
-The image is derived from the final routed core GDS as a coarse, quantized placement-density view. It intentionally excludes exact coordinates, cell identities, standard-cell geometry, routing geometry and physical scale. It is not a reconstructible layout or a screenshot of the detailed foundry implementation.
+*Final routed core viewed in Cadence Innovus, cropped from the actual lab screenshot. This is the core layout, not a packaged die.*
+
+[Alternative rendered footprint from the final GDSII export](docs/assets/placement-density.svg) (flattened overview, no editable layout geometry).
 
 ## Verification results
 

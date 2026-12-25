@@ -30,4 +30,4 @@ These are aggregate metrics from the final Golden RTL core implementation, revie
 
 ## Visual scope
 
-The conceptual architecture is non-implementational. The physical overview was derived from the final core-only GDS instance distribution via coarse spatial aggregation, then displayed with quantized relative-density colors. Exact coordinates, route segments, cell names, layer geometry and foundry data are absent. No raw design files or reproducible implementation flow are included.
+The conceptual architecture is non-implementational. The main physical overview is a cropped screenshot of the final routed core in Innovus. The alternative footprint is a flattened raster derived from the final Innovus-exported GDS top-level interconnect. Neither includes editable layout files, cell labels or precise geometric data. No raw design files or reproducible implementation flow are included.
