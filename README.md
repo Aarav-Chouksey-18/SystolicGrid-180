@@ -50,3 +50,13 @@ The final equivalence run verified the chain from the RTL through the synthesis 
 **Pending:** foundry-qualified extraction and timing, independent GDS DRC/LVS, density and metal fill, full-chip and package integration, tapeout and silicon measurements.
 
 This repository is a project showcase, not a source, design-IP or reproduction release. It intentionally contains no RTL, testbench, netlist, constraints, process libraries, raw GDS, detailed implementation instructions or raw lab logs. Publication of any implementation material requires separate authorization.
+
+## Project pictures
+
+![Routed equivalence](docs/showcase/routed-equivalence.png)
+
+Two separate formal comparisons passed; 131 primary outputs matched in both. Source: Published docs/results.md, final routed LEC table and interpretation.
+
+![Timing scale](docs/showcase/timing-scale.png)
+
+Common-scale comparison and hold inset: +6.372 ns setup versus +10 ps hold. Source: Published README and docs/results.md; final configured 50 MHz lab timing views.
